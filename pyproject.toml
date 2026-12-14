@@ -1,5 +1,5 @@
 [project]
-name = "glintt-next-template"
+name = "template-package-python"
 version = "0.2.1"
 description = "Add your description here"
 readme = "README.md"
