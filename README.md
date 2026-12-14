@@ -8,8 +8,8 @@ One or two sentences describing what this project does and who it is for.
 <img src="assets/logo.svg" alt="Project Logo" width="320" />
 
 <!-- Badge URLs point at this repository; update the owner/repo path after generating a new repository from this template -->
-[![CI](https://github.com/IT04DataCloud/template-package-python/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/IT04DataCloud/template-package-python/actions/workflows/ci.yml)
-[![Pytest Unit-tests](https://github.com/IT04DataCloud/template-package-python/actions/workflows/pytest.yml/badge.svg?branch=main)](https://github.com/IT04DataCloud/template-package-python/actions/workflows/pytest.yml)
+[![CI](https://github.com/sohamm29/template-package-python/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sohamm29/template-package-python/actions/workflows/ci.yml)
+[![Pytest Unit-tests](https://github.com/sohamm29/template-package-python/actions/workflows/pytest.yml/badge.svg?branch=main)](https://github.com/sohamm29/template-package-python/actions/workflows/pytest.yml)
 
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
